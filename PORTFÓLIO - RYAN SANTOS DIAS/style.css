@@ -1,0 +1,190 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    background-color: rgb(22, 22, 22);
+    font-family: Arial, sans-serif;
+    height: 100vh;
+    color: white;
+    }
+
+.flex {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.interface {
+    max-width: 100%;
+    height: 0 auto;
+}
+/* HEADER */
+header {
+    padding: 40px 4%;
+    box-shadow: 0 0 40px 10px #262525;
+}
+
+header > .interface {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+header a {
+    text-decoration: none;
+    color: rgb(122, 113, 113);
+}
+
+header a:hover {
+    color: white;
+
+}
+
+header nav ul {
+    list-style-type: none;
+}
+
+header nav ul li {
+    display: inline-block;
+    padding: 0 40px;
+    font-size: 29px;
+
+}
+
+.titulo {
+    color: rgb(33, 141, 141);
+    font-family: monospace ;
+    font-size: 39px;
+}
+
+.titulo:hover{
+    color: aqua;
+}
+
+/*SOBRE*/
+
+.topo {
+    color: white;
+    padding: 160px
+}
+.topo .flex h2{
+    text-align: center;
+    justify-content: center;
+    margin-bottom: 10px;
+}
+
+.topo .flex p{
+    text-align: center;
+}
+
+.topo .resumo{
+    line-height: 22px;
+    font-size: 19px;
+}
+
+#img-sobre {
+    max-width: 100%;
+    width: 300px;
+    height: 300px;
+    border-radius: 10px;
+    margin-right: 120px;
+}
+/*PROJETOS*/
+
+#projetos{
+    text-align: center ;
+    padding: 40px;
+}
+
+section.projeto{
+    padding: 80px 4%;
+    box-shadow: 0 0 40px 10px #262525;
+}
+
+section.projeto .flex{
+    justify-content: space-around;
+}
+
+.img-port{
+    width: 1150px;
+    height: 540px;
+    background-position: 100% 0%;
+    position: relative;
+    border-radius: 40px;
+    margin-bottom: 15px;
+}
+
+.img-port2 {
+    width: 1150px;
+    height: 540px;
+    background-size:contain ;
+    background-position: 100% 0%;
+    position: relative;
+    border-radius: 40px;
+}
+
+.sobrepor{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.315);
+    border-radius: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    font-weight: 600;
+    opacity: 0;
+    transition: 0.5s    ;
+}
+
+.sobrepor:hover{
+    opacity: 1;
+}
+
+/*CONTATO*/
+
+#Contato {
+    padding: 20px;
+}
+
+#Contato .contato {
+    margin-bottom: 15px;
+}
+
+#Contato .icone .whats {
+    color: green;
+    margin-bottom: 10px;
+}
+
+#Contato .icone .email {
+    color: red;
+    margin-bottom: 10px;
+}
+
+#Contato .numero {
+    margin-bottom: 10px;
+    font-size:20px;
+}
+
+#Contato .mail {
+    font-size: 20px;
+}
+
+@media screen and (max-width: 1010px) {
+    .flex {
+        flex-direction: column;
+    }
+
+    .topo .flex{
+        flex-direction: column-reverse;
+    }
+}
+
+.topo .chamada{
+    color:rgb(33, 141, 141);
+}
